@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.slowcosmos.duet",
+    "sha256_cert_fingerprints": ["16:F3:A3:BD:C1:18:50:24:4B:DC:DB:9D:82:43:0D:78:22:C9:73:A4:3A:9F:61:F8:5B:54:B9:8C:25:AA:AC:A8"]
+  }
+}]
